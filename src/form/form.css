@@ -1,0 +1,51 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 5%;
+    width: 80vh;
+    background-color: var(--color-background);
+    border-radius: var(--border-radius);
+}
+
+.form__input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form__label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.form__input {
+    height: 36px;
+    background-color: var(--color-input);
+    color: var(--color-text);
+    font-weight: 300;
+    font-size: 14px;
+    border: none;
+    border-radius: var(--border-radius);
+}
+
+.form__select {
+    height: 36px;
+    background-color: var(--color-input);
+    color: var(--color-text);
+    font-weight: 300;
+    font-size: 14px;
+    border: none;
+    border-radius: var(--border-radius);
+}
+
+.primary-button {
+    height: 36px;
+    width: 100%;
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    font-weight: 600;
+    font-size: 14px;
+    border: none;
+    border-radius: var(--border-radius);
+}
